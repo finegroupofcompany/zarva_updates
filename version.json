@@ -1,7 +1,7 @@
 {
-  "version": "4.0.0",
-  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.0.0/ZORVA_Setup.exe",
-  "sha256": "",
-  "notes": "First release",
+  "version": "4.1.0",
+  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.1.0/ZORVA_Setup.exe",
+  "sha256": "9697fd66b4b008b652181809938b91edda3a42566e1b24ddb96880e10d9ed5df",
+  "notes": "Version 4.1.0: update test release.",
   "mandatory": false
 }
