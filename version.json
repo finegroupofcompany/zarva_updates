@@ -1,9 +1,9 @@
 {
-  "version": "4.3.1",
-  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.1/ZORVA_Setup.exe",
-  "sha256": "PASTE_SHA256_OF_ZORVA_Setup.exe_HERE",
-  "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.1/ZORVA.exe",
-  "app_sha256": "PASTE_SHA256_OF_ZORVA.exe_HERE",
-  "notes": "Version 4.3.1\n- Rename button: it is now faded (light colour) when the selection is a synced PC folder, the same as the Move button.\n\nVersion 4.2.9\n- Updates: if a release has no in-app package, Zorva now updates with the full setup instead of stopping.",
+  "version": "4.3.2",
+  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.2/ZORVA_Setup.exe",
+  "sha256": "",
+  "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.2/ZORVA.exe",
+  "app_sha256": "",
+  "notes": "Version 4.3.2\n- Auto-download is off: files from your phone or other PCs are shown in the Zorva list and are downloaded only when you open them or click Download.",
   "mandatory": false
 }
