@@ -1,9 +1,9 @@
 {
   "version": "4.3.7",
   "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.7/ZORVA_Setup.exe",
-  "sha256": "REPLACE_WITH_SHA256_OF_ZORVA_Setup.exe",
+  "sha256": "",
   "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.7/ZORVA.exe",
-  "app_sha256": "REPLACE_WITH_SHA256_OF_ZORVA.exe",
-  "notes": "Version 4.3.7\n- Zorva now installs the free WinFsp driver by itself when it is missing, with no question. File Explorer then always shows every folder (video, audio, ...) and file. Windows shows its normal admin prompt once, because a driver needs it. This also fixes PCs that were updated from older versions or that once answered \"No\".\n- If the install cannot finish (no internet, or the admin prompt was refused), nothing is remembered: Zorva tries again the next time it starts, and the normal drive keeps working.\n- Update button: Download, then \"Install and restart\". A turning spinner stays on screen until the new version is running, then Zorva restarts by itself and shows which version it was updated to.",
+  "app_sha256": "",
+  "notes": "",
   "mandatory": false
 }
