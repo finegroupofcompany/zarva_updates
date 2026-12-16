@@ -1,9 +1,13 @@
 {
-  "version": "4.3.7",
-  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.7/ZORVA_Setup.exe",
+  "version": "4.3.8",
+  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.8/ZORVA_Setup.exe",
   "sha256": "",
-  "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.7/ZORVA.exe",
+  "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.8/ZORVA.exe",
   "app_sha256": "",
-  "notes": "",
+  "notes": "## What's New in v4.3.8
+
+### ⚡ Faster tab switching
+- Fixed: Sync activity, Notifications and Trash froze for a few seconds when opened with many entries.
+- These tabs now open with 30 entries. Click **Show more** to load the next 30.",
   "mandatory": false
 }
