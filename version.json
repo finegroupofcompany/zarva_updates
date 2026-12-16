@@ -1,9 +1,9 @@
 {
-  "version": "4.3.3",
-  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.3/ZORVA_Setup.exe",
-  "sha256": "PASTE_SHA256_OF_ZORVA_Setup.exe_HERE",
-  "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.3/ZORVA.exe",
-  "app_sha256": "PASTE_SHA256_OF_ZORVA.exe_HERE",
-  "notes": "Version 4.3.3\n- File Explorer now shows every Zorva file with its real size, exactly like the app list, without downloading anything. A file downloads only when you open it (and then opens straight from disk next time).\n- The setup now installs the free WinFsp driver together with Zorva (Windows asks for permission once), so every PC lists all folders AND files. If it was skipped, the app offers to install it.\n- Auto-download stays off (v4.3.2). Files already on your PC stay there.",
+  "version": "4.3.6",
+  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.6/ZORVA_Setup.exe",
+  "sha256": "",
+  "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.6/ZORVA.exe",
+  "app_sha256": "",
+  "notes": "Version 4.3.6\n- The Zorva drive in File Explorer now shows the Zorva icon.\n- The drive reports 10 TB of storage (was 1 TB).",
   "mandatory": false
 }
