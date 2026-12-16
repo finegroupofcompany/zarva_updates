@@ -4,10 +4,6 @@
   "sha256": "",
   "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.3.8/ZORVA.exe",
   "app_sha256": "",
-  "notes": "## What's New in v4.3.8
-
-### ⚡ Faster tab switching
-- Fixed: Sync activity, Notifications and Trash froze for a few seconds when opened with many entries.
-- These tabs now open with 30 entries. Click **Show more** to load the next 30.",
+  "notes": "",
   "mandatory": false
 }
