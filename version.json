@@ -1,7 +1,7 @@
-{
-  "version": "4.1.3",
-  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.1.3/ZORVA_Setup.exe",
-  "sha256": "84c5f27ba0856c51fa01724850992b534ca5e10122abf699b1203023e2b764e3",
-  "notes": "Version 4.1.3\n- Added Unlimited Trash tab in sidebar (deleted local/USB files move to Trash with original folder & delete time; Restore or Permanent Delete).\n- Smart sync intervals: 15 minutes for pen drives / external USB drives (background thread, no slowdown), 5 minutes for linked local disk folders.\n- Instant mobile logout (millisecond real-time push response).\n- Bug fixes in fast_transfer, drive_vfs, and build.bat.",
+                                                                                                                                                  {
+  "version": "4.1.4",
+  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v4.1.4/ZORVA_Setup.exe",
+  "sha256": "51cc0dd8c7b396d737a53b3e7133430f9170d64fa9996b315914a98d9d81cadf",
+  "notes": "Version 4.1.4\n- Light version: the app no longer freezes with big folders / many files (file list draws a page of rows at a time with \"Show more\", the ZORVA folder is scanned in the background, folder sizes are computed in one pass, no list rebuild on every upload percent).\n\nVersion 4.1.3\n- Added Unlimited Trash tab in sidebar (deleted local/USB files move to Trash with original folder & delete time; Restore or Permanent Delete).\n- Smart sync intervals: 15 minutes for pen drives / external USB drives (background thread, no slowdown), 5 minutes for linked local disk folders.\n- Instant mobile logout (millisecond real-time push response).\n- Bug fixes in fast_transfer, drive_vfs, and build.bat.",
   "mandatory": false
-}
+}0
