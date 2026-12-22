@@ -1,8 +1,8 @@
 {
-  "version": "5.0.1",
-  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v5.0.1/ZORVA_Setup.exe",
+  "version": "5.0.2",
+  "url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v5.0.2/ZORVA_Setup.exe",
   "sha256": "",
-  "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v5.0.1/ZORVA.exe",
+  "app_url": "https://github.com/finegroupofcompany/zarva_updates/releases/download/v5.0.2/ZORVA.exe",
   "app_sha256": "",
   "notes": "",
   "mandatory": false
